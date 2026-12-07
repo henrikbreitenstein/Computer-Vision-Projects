@@ -63,7 +63,7 @@ This combines region overlap optimization with stable pixel-wise classification.
 
 The model converged steadily over 100 epochs with decreasing training and validation loss.
 
-![Training Curve](output/loss_history.pdf)
+![Training Curve](particle_detect/output/loss_history.pdf)
 
 ---
 
@@ -71,7 +71,7 @@ The model converged steadily over 100 epochs with decreasing training and valida
 
 Example segmentation result on a validation image.
 
-![Prediction Example](output/Results_preview.pdf)
+![Prediction Example](particle_detect/output/Results_preview.pdf)
 
 From left to right:
 
